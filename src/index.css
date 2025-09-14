@@ -1,0 +1,8 @@
+*{
+    user-select: none;
+}
+
+i{
+    color: rgb(84, 166, 198);
+    font-size: 40px;
+}
